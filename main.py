@@ -2,8 +2,8 @@ import os
 
 LINE = (
     "Agents will ship better everyday apps by the end of 2027 because "
-    "yours can rebuild your 9-tap parking app overnight for 1 soaked, "
-    "furious driver, not 10 million strangers."
+    "a pill reminder for exactly 1 grandmother with shaky hands "
+    "no longer needs 100,000 users to justify existing."
 )
 
 
